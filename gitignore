@@ -1,0 +1,14 @@
+# Node modules
+node_modules/
+
+# Prisma
+api/prisma/dev.db
+api/prisma/migrations/
+
+# Docker
+*.log
+.env
+
+# Build output
+dist/
+*.DS_Store
